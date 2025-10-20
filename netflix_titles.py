@@ -152,3 +152,6 @@ plt.title('Netflix Content Distribution (Movies vs. TV Shows)', fontsize=14)
 # If you run it immediately after the first chart, it can sometimes block the second.
 # Remove the two plt.show() calls from before and ONLY use this one at the end.
 plt.show()
+
+
+# normal comment
